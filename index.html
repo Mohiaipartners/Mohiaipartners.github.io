@@ -8,676 +8,549 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohi AI Partners | Image Editing, Video, Website Design &amp; AI Agents for Businesses</title>
-<meta name="description" content="Mohi AI Partners — AI-powered image editing, video creation, website design, and AI agent automation for businesses, led by Maryam Mohi. Studio-quality creative output, agency speed. Serving the DMV area and remote clients.">
+<title>Mohi AI Partners | Maryam Mohi: Transformation, Strategy &amp; AI</title>
+<meta name="description" content="Maryam Mohi: 13 years in enterprise transformation and strategy. MBA, MS and BS. Now working on AI every day, training and evaluating models for leading AI companies, and building AI agents, websites, video and imagery for businesses.">
+<meta property="og:title" content="Mohi AI Partners | Maryam Mohi">
+<meta property="og:description" content="13 years of transformation and strategy, now working on AI every day.">
+<meta property="og:image" content="https://mohiaipartners.github.io/img/maryam-portrait-web.jpg">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700;800&family=Caveat:wght@500;700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-:root{
---cream:#F6F3F1;
---cream-soft:#EBE4E1;
---ink:#1D2238;
---ink-soft:#5B5F75;
---line:#DDD5D0;
---olive:#0B6E73;
---olive-deep:#2B3559;
---gold:#7A3345;
---surface:#FFFFFF;
-}
-@media (prefers-color-scheme: dark){
-:root:not([data-theme="light"]){
---cream:#14151C;
---cream-soft:#1C1E29;
---ink:#F2EFEC;
---ink-soft:#ABA9B8;
---line:#333750;
---olive:#36A4A9;
---olive-deep:#7A86B8;
---gold:#C97A8C;
---surface:#1C1E29;
-}
-}
-:root[data-theme="dark"]{
---cream:#14151C;
---cream-soft:#1C1E29;
---ink:#F2EFEC;
---ink-soft:#ABA9B8;
---line:#333750;
---olive:#36A4A9;
---olive-deep:#7A86B8;
---gold:#C97A8C;
---surface:#1C1E29;
-}
-
-*{box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{
-margin:0;
-font-family:"Public Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-background:var(--cream);
-color:var(--ink);
-line-height:1.6;
-overflow-x:hidden;
-}
+:root{--bg:#F6F3F1;--bg2:#EBE4E1;--ink:#1D2238;--soft:#5B5F75;--faint:#DDD5D0;--panel:#FFFFFF;--accent:#0B6E73;--wine:#7A3345;--navy:#2B3559;--mono:"IBM Plex Mono",ui-monospace,monospace;}
+*{box-sizing:border-box;min-width:0;}
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--bg);}
+body{margin:0;font:17px/1.6 "Inter Tight",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased;}
 a{color:inherit;}
-img{max-width:100%;display:block;}
-.wrap{max-width:1200px;margin:0 auto;padding:0 28px;}
-.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;}
-.display{font-family:"Space Grotesk",Impact,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.005em;line-height:1.04;}
-.script{font-family:"Caveat",cursive;font-weight:700;text-transform:none;letter-spacing:0;}
+img,video{max-width:100%;display:block;}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.025em;line-height:1.05;}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+main,header,footer{position:relative;z-index:1;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.02em;}
+.tag{font-family:var(--mono);font-size:13px;color:var(--soft);display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;}
+.tag::before{content:"";width:7px;height:7px;border:1px solid currentColor;}
+section{padding:110px 0;}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}html{scroll-behavior:auto;}}
 
-header{
-position:sticky;top:0;z-index:30;
-background:var(--cream);
-border-bottom:1px solid var(--line);
-}
-nav.wrap{display:flex;align-items:center;justify-content:space-between;height:74px;}
-.brand{font-family:"Space Grotesk";font-weight:700;font-size:19px;letter-spacing:.01em;text-decoration:none;color:var(--ink);}
-.brand span{color:var(--olive-deep);}
-.eyebrow-nav{font-family:"IBM Plex Mono";font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);display:none;}
-@media (min-width:720px){.eyebrow-nav{display:block;}}
-.menu-btn{
-width:40px;height:40px;border:1px solid var(--ink);background:transparent;cursor:pointer;
-display:flex;align-items:center;justify-content:center;position:relative;flex:none;
-}
-.menu-btn span{position:absolute;width:16px;height:1.5px;background:var(--ink);transition:transform .25s ease, opacity .25s ease;}
-.menu-btn span:first-child{transform:translateY(-4px);}
-.menu-btn span:last-child{transform:translateY(4px);}
-.menu-btn.open span:first-child{transform:rotate(45deg);}
-.menu-btn.open span:last-child{transform:rotate(-45deg);}
-
-/* Full-screen nav overlay */
-.nav-overlay{
-position:fixed;inset:0;z-index:40;background:var(--olive);
-display:none;grid-template-columns:1.3fr 1fr;
-}
-.nav-overlay.open{display:grid;}
-.nav-overlay-links{padding:100px 48px 48px;display:flex;flex-direction:column;gap:10px;justify-content:center;}
-.nav-overlay-links a{
-display:flex;align-items:baseline;gap:18px;text-decoration:none;color:var(--cream);
-font-family:"Space Grotesk";font-weight:700;font-size:clamp(32px,5.5vw,56px);text-transform:uppercase;
-border-bottom:1px solid color-mix(in srgb, var(--cream) 25%, transparent);padding-bottom:10px;
-}
-.nav-overlay-links a .ni{font-family:"IBM Plex Mono";font-size:13px;color:color-mix(in srgb, var(--cream) 60%, transparent);}
-.nav-overlay-links a:hover{color:var(--ink);}
-.nav-overlay-img{position:relative;overflow:hidden;display:none;}
-@media (min-width:860px){.nav-overlay-img{display:block;}}
-.nav-overlay-img img{width:100%;height:100%;object-fit:cover;}
-.nav-close{
-position:absolute;top:24px;right:28px;z-index:2;width:42px;height:42px;border:1px solid var(--cream);
-background:transparent;color:var(--cream);cursor:pointer;font-size:20px;
-}
-.nav-overlay-foot{
-position:absolute;bottom:28px;left:48px;right:48px;display:flex;gap:22px;flex-wrap:wrap;
-font-family:"IBM Plex Mono";font-size:12px;color:var(--cream);
-}
-.nav-overlay-foot a{text-decoration:none;opacity:.85;}
-.nav-overlay-foot a:hover{opacity:1;}
-@media (max-width:859px){.nav-overlay{grid-template-columns:1fr;} .nav-overlay-links{padding:90px 24px 24px;}}
-
-.btn{
-display:inline-flex;align-items:center;gap:8px;
-padding:13px 26px;border-radius:0;
-background:var(--ink);color:var(--cream);
-text-decoration:none;font-weight:600;font-size:13.5px;letter-spacing:.03em;text-transform:uppercase;
-border:1px solid var(--ink);cursor:pointer;
-transition:opacity .15s ease;
-}
-.btn:hover{opacity:.78;}
-.btn-outline{background:transparent;color:var(--ink);border:1px solid var(--ink);}
-.btn-outline:hover{background:var(--ink);color:var(--cream);opacity:1;}
-.btn-on-dark{background:var(--gold);color:var(--cream);border:1px solid var(--gold);}
-.btn-on-dark:hover{opacity:.85;}
-
-section{padding:100px 0;}
-section.tight{padding:68px 0;}
-.eyebrow{
-font-family:"IBM Plex Mono";font-size:12px;font-weight:500;letter-spacing:.12em;
-text-transform:uppercase;color:var(--olive-deep);
-display:flex;align-items:center;gap:10px;margin-bottom:18px;
-}
-.eyebrow::before{content:"";width:22px;height:1px;background:var(--olive-deep);}
-.section-head{max-width:640px;margin:0 0 50px;}
-h2.display{font-size:clamp(38px,6vw,78px);margin:0 0 16px;}
-.section-head p{color:var(--ink-soft);font-size:16.5px;margin:0;}
-
-/* Hero */
-.hero{
-position:relative;min-height:88vh;display:flex;align-items:flex-end;
-overflow:hidden;
-}
-.hero-media{position:absolute;inset:0;background-size:cover;background-position:center;}
-.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;}
-.hero-media::after{
-content:"";position:absolute;inset:0;
-background:linear-gradient(180deg, rgba(20,18,10,.35) 0%, rgba(20,18,10,.55) 55%, rgba(20,18,10,.82) 100%);
-}
-.hero-inner{position:relative;z-index:1;padding:64px 28px 56px;width:100%;box-sizing:border-box;}
-.hero .eyebrow{color:var(--gold);}
-.hero .eyebrow::before{background:var(--gold);}
-h1.headline{color:var(--cream);font-size:clamp(40px,8vw,108px);margin:0 0 22px;line-height:1.04;}
-h1.headline .accent{display:block;color:var(--gold);margin-top:6px;}
-h1.headline .script{font-size:0.42em;color:var(--cream);vertical-align:middle;display:inline-block;margin:8px 8px 4px 0;}
-.lede{font-size:18px;color:color-mix(in srgb, var(--cream) 85%, transparent);max-width:520px;margin:0 0 34px;}
-.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
-.btn-outline-hero{color:var(--cream);border-color:var(--cream);}
-.btn-outline-hero:hover{background:var(--cream);color:var(--ink);}
-@media (min-width:901px){
-.hero-inner{margin-left:auto;margin-right:0;max-width:640px;text-align:right;}
-.hero .eyebrow{justify-content:flex-end;}
-.lede{margin-left:auto;margin-right:0;}
-.hero-ctas{justify-content:flex-end;}
-}
-/* Mobile: stack hero text below the image instead of overlaying it, for readability */
-@media (max-width:680px){
-.hero{display:block;min-height:0;}
-.hero-media{position:relative;inset:auto;height:44vh;min-height:280px;}
-.hero-media::after{background:linear-gradient(180deg, rgba(20,18,10,0) 55%, rgba(20,18,10,.28) 100%);}
-.hero-video{position:absolute;}
-.hero-inner{
-position:static;background:var(--cream);color:var(--ink);
-padding:30px 24px 38px;margin:0;max-width:none;text-align:left;
-}
-.hero .eyebrow{justify-content:flex-start;}
-h1.headline{color:var(--ink);font-size:clamp(34px,11vw,52px);line-height:1.12;}
-h1.headline .script{color:var(--ink);margin:10px 10px 6px 0;}
-h1.headline .accent{margin-top:4px;}
-.lede{font-size:15.5px;color:var(--ink-soft);margin-left:0;margin-right:0;}
-.hero-ctas{justify-content:flex-start;}
-.btn-outline-hero{color:var(--ink);border-color:var(--ink);}
-.btn-outline-hero:hover{background:var(--ink);color:var(--cream);}
+header{position:sticky;top:0;z-index:20;background:rgba(246,243,241,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--faint);}
+nav.wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px;max-width:none;}
+.brand{font-weight:600;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:12px;}
+.brand i{width:12px;height:12px;border:1.5px solid var(--accent);display:inline-block;transform:rotate(45deg);}
+.nav-links{display:flex;gap:28px;align-items:center;}
+.nav-links a{text-decoration:none;font-size:15px;color:var(--soft);}
+.nav-links a:hover{color:var(--ink);}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--wine);color:#fff!important;padding:11px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;transition:transform .2s ease,box-shadow .2s ease;border:0;}
+.pill:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.25);}
+.pill.ghost{background:transparent;color:var(--ink)!important;border:1px solid var(--ink);}
+.pill.ghost:hover{background:var(--ink);color:#fff!important;}
+.menu-btn{display:none;width:44px;height:44px;border:1px solid var(--faint);background:transparent;border-radius:10px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;}
+.menu-btn span{width:18px;height:1.5px;background:var(--ink);}
+@media (max-width:920px){
+.menu-btn{display:flex;}
+.nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg2);padding:8px 28px 22px;border-bottom:1px solid var(--faint);}
+.nav-links.open{display:flex;}
+.nav-links a{padding:14px 0;border-bottom:1px solid var(--faint);font-size:17px;}
+.nav-links .pill{margin-top:16px;justify-content:center;border-bottom:0;}
 }
 
-/* Portfolio / collage */
-.collage{display:flex;align-items:flex-start;gap:28px;margin-top:64px;flex-wrap:wrap;}
-.collage-item{position:relative;flex:1 1 220px;}
-.collage-item img,.collage-item video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border:1px solid var(--line);}
-.collage-item:nth-child(1){margin-top:60px;}
-.collage-item:nth-child(2){flex:1 1 220px;transform:rotate(-1deg);}
-.collage-item:nth-child(3){margin-top:30px;transform:rotate(1.2deg);}
-.collage-cap{font-family:"IBM Plex Mono";font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);font-weight:700;margin-top:12px;}
-@media (max-width:760px){
-.collage{flex-direction:column;}
-.collage-item{margin-top:0 !important;transform:none !important;width:100%;}
-}
+.index{position:fixed;left:22px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:12px;font-family:var(--mono);font-size:12.5px;}
+.index a{display:flex;align-items:center;justify-content:space-between;gap:18px;width:112px;text-decoration:none;color:rgba(29,34,56,.55);transition:color .3s;}
+.index a::after{content:"";width:7px;height:7px;border-radius:50%;border:1px solid currentColor;transition:background .3s,transform .3s;}
+.index a.on{color:var(--ink);}
+.index a.on::after{background:var(--accent);border-color:var(--accent);transform:scale(1.3);}
+@media (max-width:1239px){.index{display:none;}}
+@media (min-width:1240px){main,footer{padding-left:140px;}}
 
-/* Full bleed script section */
-.fullbleed{
-position:relative;min-height:62vh;background-size:cover;background-position:center;
-display:flex;align-items:center;
-}
-.fullbleed::after{content:"";position:absolute;inset:0;background:rgba(18,16,9,.38);}
-.fullbleed-inner{position:relative;z-index:1;padding:60px 0;}
-.fullbleed .script{font-size:clamp(34px,6vw,64px);color:var(--gold);display:block;line-height:1.05;}
-.fullbleed p{color:var(--cream);max-width:420px;font-size:15.5px;margin-top:18px;}
+.hero{min-height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;max-width:1280px;margin:0 auto;padding:60px 28px 40px;}
+.hero h1{font-size:clamp(42px,6vw,84px);font-weight:600;margin-bottom:26px;}
+.hero h1 .out{color:transparent;-webkit-text-stroke:1.5px var(--ink);display:block;}
+.hero h1 .fill{display:block;background:linear-gradient(90deg,var(--ink) 0 50%,transparent 50%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px var(--ink);animation:fillIn 1.6s .4s cubic-bezier(.6,0,.2,1) forwards;}
+@keyframes fillIn{to{background-position:0 0;}}
+.hero p{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:540px;margin:0 0 34px;}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px;}
+.chips span{font-family:var(--mono);font-size:12.5px;padding:7px 12px;border:1px solid var(--faint);background:var(--panel);color:var(--navy);}
+.graph-box{position:relative;aspect-ratio:1/1;width:100%;max-width:620px;justify-self:end;}
+#graph{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:pan-y;}
+.graph-cap{position:absolute;bottom:0;right:0;font-family:var(--mono);font-size:12px;color:rgba(29,34,56,.55);}
+@media (max-width:900px){.hero{grid-template-columns:1fr;min-height:0;padding-top:48px;}.graph-box{max-width:480px;justify-self:center;}}
 
-/* Olive block */
-.olive-block{background:var(--olive);color:var(--ink);}
-.olive-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;align-items:center;}
-.olive-grid h2{margin:0 0 18px;}
-.olive-grid p{font-size:16px;color:color-mix(in srgb, var(--ink) 80%, transparent);max-width:460px;margin:0 0 26px;}
-.olive-link{font-family:"IBM Plex Mono";font-size:13px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:3px;}
-.tilt-pair{position:relative;height:340px;}
-.tilt-pair img{position:absolute;border:4px solid var(--surface);box-shadow:0 14px 28px rgba(0,0,0,.18);}
-.tilt-pair .t1{width:62%;left:0;top:10px;transform:rotate(-4deg);z-index:1;}
-.tilt-pair .t2{width:54%;right:0;bottom:0;transform:rotate(5deg);z-index:2;}
-@media (max-width:860px){.olive-grid{grid-template-columns:1fr;gap:40px;} .tilt-pair{height:260px;}}
+.big{font-size:clamp(60px,13vw,190px);font-weight:500;letter-spacing:-.045em;line-height:.95;color:transparent;-webkit-text-stroke:1.2px var(--ink);background:linear-gradient(90deg,var(--ink) 0 calc(var(--p,0)*100%),transparent calc(var(--p,0)*100%));-webkit-background-clip:text;background-clip:text;margin:0 0 56px -4px;white-space:nowrap;padding-bottom:.08em;}
 
-/* Pull quote */
-.pullquote{max-width:900px;}
-.pullquote .script{color:var(--olive-deep);}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--faint);border-bottom:1px solid var(--faint);}
+.stat{padding:34px 24px;border-left:1px solid var(--faint);}
+.stat:first-child{border-left:0;padding-left:0;}
+.stat b{display:block;font-size:clamp(38px,4.6vw,60px);font-weight:500;letter-spacing:-.04em;line-height:1;margin-bottom:12px;}
+.stat span{color:var(--soft);font-size:15px;display:block;line-height:1.45;}
+@media (max-width:860px){.stats{grid-template-columns:1fr 1fr;}.stat{border-top:1px solid var(--faint);padding:26px 16px;}.stat:nth-child(-n+2){border-top:0;}.stat:nth-child(3){border-left:0;padding-left:0;}}
 
-/* Background / credentials */
-.bio-grid{display:grid;grid-template-columns:0.95fr 1.05fr;gap:64px;margin-top:56px;}
-.portrait-row{display:flex;gap:26px;align-items:flex-end;margin-bottom:36px;}
-.portrait-row img{width:180px;height:225px;object-fit:cover;border:1px solid var(--line);}
-.portrait-row .pname{font-family:"Public Sans";font-weight:700;font-size:16px;margin-bottom:4px;}
-.portrait-row .prole{font-family:"IBM Plex Mono";font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--olive-deep);}
-.bio-copy p{color:var(--ink-soft);font-size:15.5px;margin:0 0 16px;}
-.cred-group{margin-bottom:28px;}
-.cred-group:last-child{margin-bottom:0;}
-.cred-label{font-family:"IBM Plex Mono";font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-deep);margin-bottom:14px;}
-.cred-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);}
-.cred-list li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px;}
-.cred-list li .meta{color:var(--ink-soft);font-family:"IBM Plex Mono";font-size:12.5px;white-space:nowrap;text-align:right;}
-@media (max-width:860px){.bio-grid{grid-template-columns:1fr;gap:36px;}}
+.panel{background:var(--panel);border:1px solid var(--faint);transition:border-color .3s,transform .3s,background .3s;}
+.panel:hover{border-color:rgba(11,110,115,.6);box-shadow:0 10px 30px rgba(29,34,56,.08);}
 
-/* Services index */
-.index-list{border-top:1px solid var(--line);margin-top:10px;}
-.index-row{display:grid;grid-template-columns:64px 1fr 1.1fr 140px;gap:30px;padding:34px 0;border-bottom:1px solid var(--line);align-items:center;}
-.index-row .num{font-family:"Space Grotesk";font-weight:700;font-size:22px;color:var(--olive-deep);align-self:baseline;}
-.index-row h3{font-family:"Public Sans";font-weight:700;font-size:21px;margin:0;align-self:baseline;letter-spacing:-.01em;}
-.index-row p{margin:0;color:var(--ink-soft);font-size:15px;max-width:480px;align-self:baseline;}
-.index-row .row-img{width:140px;height:104px;overflow:hidden;border:1px solid var(--line);}
-.index-row .row-img img{width:100%;height:100%;object-fit:cover;display:block;}
-@media (max-width:760px){
-.index-row{grid-template-columns:36px 1fr;}
-.index-row p{grid-column:2;margin-top:8px;}
-.index-row .row-img{grid-column:1 / -1;width:100%;height:170px;margin-top:14px;}
-}
+.about{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:60px;align-items:start;}
+.portrait{padding:10px;}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;}
+.portrait .mono{padding:12px 4px 2px;color:var(--soft);display:flex;justify-content:space-between;}
+.about h2{font-size:clamp(30px,3.8vw,46px);margin-bottom:24px;}
+.about p{font-size:19px;color:var(--soft);margin:0 0 18px;max-width:640px;}
+.about strong{color:var(--ink);font-weight:600;}
+@media (max-width:860px){.about{grid-template-columns:1fr;}.portrait{max-width:320px;}}
 
-/* Approach steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;}
-.step{padding:26px 22px;border:1px solid var(--line);background:var(--surface);}
-.step .idx{font-family:"Space Grotesk";font-weight:700;font-size:26px;color:var(--olive-deep);margin-bottom:14px;}
-.step h4{font-family:"Public Sans";font-weight:700;margin:0 0 8px;font-size:16px;}
-.step p{margin:0;color:var(--ink-soft);font-size:14px;}
-@media (max-width:860px){.steps{grid-template-columns:1fr 1fr;}}
+.lead{font-size:clamp(22px,2.4vw,30px);max-width:820px;margin:0 0 48px;font-weight:400;line-height:1.35;color:var(--soft);}
+.lead strong{color:var(--ink);font-weight:600;}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+.card{padding:28px 24px;}
+.card .n{font-family:var(--mono);font-size:12.5px;color:var(--accent);margin-bottom:28px;display:block;}
+.card h3{font-size:22px;margin-bottom:10px;}
+.card p{margin:0;color:var(--soft);font-size:16px;}
+@media (max-width:960px){.grid4{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.grid4{grid-template-columns:1fr;}}
+
+.ai{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start;}
+.ai h2{font-size:clamp(30px,3.8vw,46px);margin-bottom:20px;}
+.ai > div > p{color:var(--soft);font-size:18px;margin:0 0 28px;}
+.logos{display:flex;flex-wrap:wrap;gap:10px;}
+.logos span{font-weight:600;font-size:17px;padding:12px 18px;}
+.since{margin-top:22px;color:rgba(29,34,56,.55);}
+.ai-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--faint);}
+.ai-list li{padding:22px 0 22px 34px;border-bottom:1px solid var(--faint);position:relative;color:var(--soft);transition:padding .3s;}
+.ai-list li:hover{padding-left:44px;}
+.ai-list li::before{content:"";position:absolute;left:4px;top:31px;width:9px;height:9px;border:1px solid var(--accent);transform:rotate(45deg);transition:background .3s;}
+.ai-list li:hover::before{background:var(--accent);}
+.ai-list strong{display:block;color:var(--ink);font-size:19px;font-weight:600;margin-bottom:2px;}
+@media (max-width:900px){.ai{grid-template-columns:1fr;}}
+
+.edu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.edu{padding:30px 26px;display:flex;flex-direction:column;min-height:270px;}
+.edu .deg{font-size:64px;font-weight:500;letter-spacing:-.04em;line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--ink);transition:color .4s;margin-bottom:22px;}
+.edu:hover .deg{color:var(--ink);}
+.edu h3{font-size:21px;margin-bottom:8px;}
+.edu .school{font-weight:500;}
+.edu .note{color:var(--soft);font-size:15px;margin-top:4px;}
+.edu .yr{margin-top:auto;padding-top:20px;color:rgba(29,34,56,.55);}
+.certs{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+.certs .mono{color:var(--soft);margin-right:8px;}
+.certs .c{padding:9px 15px;font-size:15px;}
+.certs small{color:var(--soft);font-family:var(--mono);font-size:12px;margin-left:8px;}
+@media (max-width:860px){.edu-grid{grid-template-columns:1fr;}.edu{min-height:0;}}
+
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.svc{overflow:hidden;display:flex;flex-direction:column;}
+.svc .img{height:200px;overflow:hidden;border-bottom:1px solid var(--faint);background:var(--bg2);}
+.svc img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+.svc:hover img{transform:scale(1.06);}
+.svc .body{padding:22px 22px 26px;}
+.svc .n{font-family:var(--mono);font-size:12.5px;color:var(--accent);}
+.svc h3{font-size:21px;margin:8px 0;}
+.svc p{margin:0;color:var(--soft);font-size:16px;}
+.svc.start{justify-content:center;background:rgba(11,110,115,.06);border-color:rgba(11,110,115,.4);}
+@media (max-width:960px){.svc-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.svc-grid{grid-template-columns:1fr;}}
+
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.work .panel{padding:8px;}
+.work img,.work video{width:100%;aspect-ratio:4/5;object-fit:cover;}
+.work .mono{padding:12px 6px 4px;color:var(--soft);}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:80px;}
+.split h3{font-size:clamp(26px,3vw,36px);margin-bottom:14px;}
+.split p{color:var(--soft);margin:0 0 22px;}
+.link{color:var(--accent);text-decoration:none;font-family:var(--mono);font-size:14px;border-bottom:1px solid var(--accent);padding-bottom:3px;}
+.compare{position:relative;width:100%;max-width:520px;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--faint);cursor:ew-resize;touch-action:none;justify-self:end;}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none;}
+.compare .before{clip-path:inset(0 50% 0 0);}
+.compare .t{position:absolute;top:14px;font-family:var(--mono);font-size:11.5px;color:#fff;background:rgba(29,34,56,.8);padding:6px 11px;z-index:4;pointer-events:none;}
+.compare .t.l{left:14px;}.compare .t.r{right:14px;}
+.handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;z-index:3;transform:translateX(-50%);pointer-events:none;}
+.handle::before{content:"\21D4";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;}
+@media (max-width:860px){.work{grid-template-columns:1fr;}.split{grid-template-columns:1fr;gap:32px;}.compare{justify-self:center;}}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;}
+.steps::before{content:"";position:absolute;top:18px;left:0;right:0;height:1px;background:linear-gradient(90deg,var(--accent) calc(var(--p,0)*100%),var(--faint) 0);}
+.step{padding:0 22px 0 0;position:relative;}
+.step .dot{width:37px;height:37px;border-radius:50%;background:var(--bg);border:1px solid var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;color:var(--accent);margin-bottom:22px;position:relative;}
+.step h3{font-size:20px;margin-bottom:8px;}
+.step p{margin:0;color:var(--soft);font-size:16px;}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr;gap:34px 0;}.steps::before{display:none;}}
 @media (max-width:520px){.steps{grid-template-columns:1fr;}}
 
-/* Testimonials */
-.testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
-.testimonial{padding:32px 28px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;}
-.testimonial .quote-mark{font-family:"Space Grotesk";font-weight:700;font-size:40px;color:var(--olive-deep);line-height:1;margin-bottom:10px;}
-.testimonial p{color:var(--ink);font-size:15px;line-height:1.65;margin:0 0 20px;flex:1;}
-.testimonial .by-row{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin-top:auto;}
-.testimonial .avatar{width:34px;height:34px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg, var(--ink) 0%, var(--olive-deep) 100%);color:var(--cream);}
-.testimonial .avatar svg{width:16px;height:16px;}
-.testimonial .by{font-family:"IBM Plex Mono";font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--olive-deep);}
-@media (max-width:860px){.testimonials{grid-template-columns:1fr;}}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.quote{padding:30px 26px;display:flex;flex-direction:column;}
+.quote .q{font-size:56px;line-height:.7;color:var(--accent);margin-bottom:10px;}
+.quote p{margin:0 0 22px;font-size:16px;flex:1;}
+.quote .mono{color:var(--soft);border-top:1px solid var(--faint);padding-top:14px;}
+@media (max-width:900px){.quotes{grid-template-columns:1fr;}}
 
-/* Blog teaser */
-.blog-teaser{border:1px solid var(--line);padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--surface);}
-.blog-teaser .post-date{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-deep);margin-bottom:10px;}
-.blog-teaser h3{margin:0 0 6px;font-size:19px;font-family:"Public Sans";font-weight:700;}
-.blog-teaser p{color:var(--ink-soft);margin:0;font-size:14.5px;}
+.blog{padding:34px 38px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;}
+.blog h3{font-size:24px;margin:6px 0;}
+.blog p{margin:0;color:var(--soft);max-width:640px;}
+.cta{text-align:center;padding:130px 0 120px;}
+.cta h2{font-size:clamp(40px,6.4vw,96px);margin:0 auto 24px;max-width:1000px;}
+.cta h2 .out{color:transparent;-webkit-text-stroke:1.3px var(--ink);}
+.cta p{color:var(--soft);font-size:19px;max-width:620px;margin:0 auto 36px;}
+.cta .ctas{justify-content:center;}
+.cta .mono{display:block;margin-top:22px;color:rgba(29,34,56,.55);}
+footer{border-top:1px solid var(--faint);padding:30px 0 40px;}
+.frow{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;color:var(--soft);font-size:14.5px;}
+.frow nav{display:flex;gap:24px;}
+.frow a{text-decoration:none;}
+.frow a:hover{color:var(--ink);}
 
-/* CTA panel */
-.cta-panel{
-background:var(--ink);color:var(--cream);padding:72px 56px;text-align:left;
-display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;
-}
-.cta-panel h2{color:var(--cream);margin-bottom:10px;}
-.cta-panel p{color:color-mix(in srgb, var(--cream) 68%, transparent);max-width:420px;margin:0;font-size:15.5px;}
-
-footer{border-top:1px solid var(--line);padding:40px 0;}
-.footer-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
-.footer-row p{margin:0;color:var(--ink-soft);font-size:13px;font-family:"IBM Plex Mono";}
-.footer-links{display:flex;gap:22px;}
-.footer-links a{text-decoration:none;color:var(--ink-soft);font-size:13px;}
-.footer-links a:hover{color:var(--ink);}
-
-@media (max-width:860px){
-.cta-panel{grid-template-columns:1fr;text-align:left;padding:40px 26px;}
-}
-
-/* Before/after compare slider */
-.compare-wrap{position:relative;max-width:520px;margin:0 auto;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--line);cursor:ew-resize;touch-action:none;}
-.compare-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;user-select:none;}
-.compare-before{clip-path:inset(0 50% 0 0);}
-.compare-tag{position:absolute;top:14px;font-family:"IBM Plex Mono";font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(29,34,56,.78);padding:6px 12px;border-radius:999px;z-index:4;pointer-events:none;}
-.compare-tag.before{left:14px;}
-.compare-tag.after{right:14px;}
-.compare-handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--cream);z-index:3;transform:translateX(-50%);pointer-events:none;}
-.compare-handle::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:var(--cream);border:1px solid var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.25);}
-.compare-handle::after{content:"\21D4";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:17px;color:var(--ink);}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);}
+.rv.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;}.hero h1 .fill{background-position:0 0;}}
 </style>
 </head>
 <body>
+<canvas id="sky" aria-hidden="true"></canvas>
 
 <header>
-<nav class="wrap">
-<a class="brand" href="#top">MOHI <span>AI</span> PARTNERS</a>
-<span class="eyebrow-nav">DMV &amp; REMOTE &mdash; CREATIVE STUDIO</span>
-<button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span></button>
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><i></i>Mohi AI Partners</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="nav-links" id="navLinks">
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#ai-work">AI work</a>
+<a href="#education">Education</a>
+<a href="#services">Services</a>
+<a href="work/index.html">Portfolio</a>
+<a href="blog/index.html">Blog</a>
+<a class="pill" href="#contact">Get in touch</a>
+</div>
 </nav>
 </header>
 
-<div class="nav-overlay" id="navOverlay">
-<div class="nav-overlay-links">
-<a href="#top" data-close><span class="ni">01</span>Home</a>
-<a href="#services" data-close><span class="ni">02</span>Services</a>
-<a href="#portfolio" data-close><span class="ni">03</span>Portfolio</a>
-<a href="work/index.html"><span class="ni">04</span>Sample Work</a>
-<a href="#background" data-close><span class="ni">05</span>Background</a>
-<a href="#testimonials" data-close><span class="ni">06</span>Testimonials</a>
-<a href="blog/index.html"><span class="ni">07</span>Insights</a>
-<a href="#contact" data-close><span class="ni">08</span>Inquire</a>
-</div>
-<div class="nav-overlay-img">
-<img src="img/maryam-portrait-web.jpg" alt="Maryam Mohi">
-</div>
-<button class="nav-close" id="navClose" aria-label="Close menu">&times;</button>
-<div class="nav-overlay-foot">
-<a href="mailto:mohimaryam@gmail.com">Email</a>
-<a href="blog/index.html">Blog</a>
-<a href="#contact" data-close>Book a Free Consult</a>
-</div>
-</div>
+<nav class="index" id="sideIndex" aria-label="Sections">
+<a href="#top">Intro</a>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#ai-work">AI work</a>
+<a href="#education">Education</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Work</a>
+<a href="#contact">Contact</a>
+</nav>
 
+<main>
 <section class="hero" id="top">
-<div class="hero-media" style="background-image:url('https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164101_82313769-9ae2-4a2f-8024-f0f507ec2970.png');">
-<video class="hero-video" autoplay muted loop playsinline poster="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164101_82313769-9ae2-4a2f-8024-f0f507ec2970.png">
-<source src="video/hero-banner.mp4" type="video/mp4">
-</video>
-</div>
-<div class="wrap hero-inner">
-<span class="eyebrow mono">DMV &amp; Remote &mdash; Image, Video &amp; Web Studio</span>
-<h1 class="headline display">Your work,<br><span class="script">finally</span><span class="accent">seen.</span></h1>
-<p class="lede">Polished product and brand imagery, video that gets watched, and a website that converts &mdash; produced with AI speed and run with the discipline of someone who's managed delivery for Fortune 500 banks.</p>
-<div class="hero-ctas">
-<a class="btn btn-on-dark" href="#contact">Book a Free Consult</a>
-<a class="btn btn-outline btn-outline-hero" href="#services">See Services</a>
-</div>
-</div>
-</section>
-
-<section id="services" class="tight" style="background:var(--cream-soft);">
-<div class="wrap">
-<div class="section-head">
-<span class="eyebrow mono">What I Do</span>
-<h2 class="display" style="font-size:clamp(32px,4.6vw,52px);">Five ways I can help</h2>
-<p>Focused, high-craft creative production &mdash; powered by AI, delivered with the discipline of an enterprise program manager.</p>
-</div>
-<div class="index-list">
-<div class="index-row">
-<div class="num">01</div>
-<h3>AI Agents &amp; Automation</h3>
-<p>Custom AI agents that handle the repetitive stuff &mdash; scheduling, follow-up emails, data entry, answering common questions &mdash; so you get hours back without a big tech lift.</p>
-<div class="row-img"><img src="img/samples/ai-agents.jpg" alt="" loading="lazy"></div>
-</div>
-<div class="index-row">
-<div class="num">02</div>
-<h3>AI Training &amp; Expert Data</h3>
-<p>Hands-on expert AI training for AI labs &mdash; recording real workflows, writing task specs, and producing quality-reviewed training data. Available as guidance if you want to break into this work yourself, or as a done-for-you service if your team needs subject-matter-expert data produced.</p>
-<div class="row-img"><img src="img/samples/ai-training.jpg" alt="" loading="lazy"></div>
-</div>
-<div class="index-row">
-<div class="num">03</div>
-<h3>Website Design</h3>
-<p>Custom, on-brand websites &mdash; from a single sharp landing page to a full business site &mdash; designed and built fast, and easy to hand off or keep maintaining with me.</p>
-<div class="row-img"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164024_f300355a-d0cd-405f-9a6d-d98e5ea2f3f9.png" alt="" loading="lazy"></div>
-</div>
-<div class="index-row">
-<div class="num">04</div>
-<h3>Video Creation</h3>
-<p>Social, ad, and product video &mdash; scripted, generated, and edited into scroll-stopping content, without the cost or lead time of a traditional production crew.</p>
-<div class="row-img"><img src="img/video-creation-sample.jpg" alt="" loading="lazy"></div>
-</div>
-<div class="index-row">
-<div class="num">05</div>
-<h3>Image Editing &amp; Retouching</h3>
-<p>Product photography cleanup, background removal and compositing, batch editing for catalogs, and ad-ready polish &mdash; fast turnaround, consistent quality across hundreds of images.</p>
-<div class="row-img"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164101_f424e246-ae0c-4dc9-924f-b704f5fc2c00.png" alt="" loading="lazy"></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="tight" style="padding-top:0;">
-<div class="wrap">
-<div class="cta-panel">
 <div>
-<h2 class="display" style="font-size:clamp(30px,4.4vw,48px);">Let's get your business working harder.</h2>
-<p>Book a free intro consult &mdash; a clear conversation about your images, video, website, or AI automation, no pressure.</p>
+<span class="tag">Maryam Mohi &middot; Founder, Mohi AI Partners</span>
+<h1><span class="out">13 years of transformation.</span><span class="fill">Now working on AI every day.</span></h1>
+<p>I spent 13 years leading transformation and strategy for Fortune 500 organizations. Today I train and evaluate models for leading AI companies, and build AI agents, websites, video and imagery for businesses.</p>
+<div class="ctas">
+<a class="pill" href="#contact">Book a free consult</a>
+<a class="pill ghost" href="#experience">See highlights</a>
 </div>
-<a class="btn btn-on-dark" href="mailto:mohimaryam@gmail.com?subject=Free%20AI%20Consult%20Request">Book a Free Consult</a>
+<div class="chips"><span>MBA &middot; MS &middot; BS</span><span>13 yrs transformation &amp; strategy</span><span>Mercor &middot; Micro1 &middot; LinkedIn AI</span></div>
+</div>
+<div class="graph-box">
+<canvas id="graph" aria-label="Interactive map connecting Maryam's experience, education and AI work"></canvas>
+<span class="graph-cap">hover the map &middot; click a node to jump</span>
+</div>
+</section>
+
+<div class="wrap">
+<div class="stats rv">
+<div class="stat"><b data-count="13" data-suffix=" yrs">13 yrs</b><span>in transformation &amp; strategy</span></div>
+<div class="stat"><b data-count="3" data-prefix="$" data-suffix="M+">$3M+</b><span>in measured savings from automation</span></div>
+<div class="stat"><b data-count="3">3</b><span>degrees: MBA, MS and BS</span></div>
+<div class="stat"><b data-count="3" data-suffix="+">3+</b><span>AI companies I work with</span></div>
+</div>
+</div>
+
+<section id="about">
+<div class="wrap about">
+<div class="portrait panel rv"><img src="img/maryam-portrait-web.jpg" alt="Maryam Mohi" width="340" height="425"><div class="mono"><span>Maryam Mohi</span><span>Potomac, MD</span></div></div>
+<div class="rv">
+<span class="tag">About me</span>
+<h2>Engineer by training. Transformation leader by trade. AI builder now.</h2>
+<p>I started as a software engineer, earned a master's in computer and telecommunication networks, then an <strong>MBA</strong>. For <strong>13 years</strong> I led enterprise transformation and strategy for large Fortune 500 organizations.</p>
+<p>My job was to take messy, high-stakes change and make it land: redesign how work gets done, automate the manual parts, and get people to actually adopt the new way of working.</p>
+<p>Today I work on <strong>AI every day</strong>. I train and evaluate AI models on projects for leading AI companies, and through Mohi AI Partners I help businesses put AI to work.</p>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="wrap">
+<div class="big" data-fill>Experience</div>
+<p class="lead rv"><strong>13 years in transformation &amp; strategy</strong> for Fortune 500 organizations. The short version:</p>
+<div class="grid4">
+<div class="card panel rv"><span class="n">/01</span><h3>$3M+ saved</h3><p>Measured savings from automation and process redesign.</p></div>
+<div class="card panel rv"><span class="n">/02</span><h3>100+ projects governed</h3><p>Portfolio, PMO and delivery leadership across large programs.</p></div>
+<div class="card panel rv"><span class="n">/03</span><h3>AI adoption at scale</h3><p>Led AI rollouts inside the enterprise, from pilot to full adoption.</p></div>
+<div class="card panel rv"><span class="n">/04</span><h3>25% fewer inquiries</h3><p>GenAI support agents that cut customer-service volume.</p></div>
+</div>
+</div>
+</section>
+
+<section id="ai-work">
+<div class="wrap">
+<div class="big" data-fill>AI, daily</div>
+<div class="ai">
+<div class="rv">
+<span class="tag">AI training &amp; evaluation</span>
+<h2>Teaching models how real work gets done</h2>
+<p>I take on projects from leading AI companies as an expert contributor, using my business and program background to train models and catch where they fall short.</p>
+<div class="logos"><span class="panel">Mercor</span><span class="panel">Micro1</span><span class="panel">LinkedIn AI Trainer Program</span></div>
+<div class="since mono">AI Model Evaluation &amp; Training Contributor &middot; Sep 2026 &ndash; present</div>
+</div>
+<ul class="ai-list rv">
+<li><strong>AI agent evaluation</strong>Testing AI agents on realistic business tasks and grading where they succeed, stall or go wrong.</li>
+<li><strong>Expert workflow demonstrations</strong>Recording real professional workflows step by step so agents learn how experts work.</li>
+<li><strong>Response quality review</strong>Scoring model answers for accuracy, usefulness and judgment, with written rationales.</li>
+<li><strong>Multilingual training</strong>Helping teach an AI model the Persian language as a native speaker.</li>
+<li><strong>Business domain expertise</strong>Bringing 13 years of transformation and strategy to expert tasks.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="wrap">
+<div class="big" data-fill>Education</div>
+<div class="edu-grid">
+<div class="edu panel rv"><div class="deg">MBA</div><h3>Master of Business Administration</h3><div class="school">University of Houston</div><div class="note">C.T. Bauer College of Business</div><div class="yr mono">2014</div></div>
+<div class="edu panel rv"><div class="deg">MS</div><h3>Computer &amp; Telecommunication Networks</h3><div class="school">Sharif University of Technology</div><div class="note">One of Iran's leading engineering universities</div><div class="yr mono">2008</div></div>
+<div class="edu panel rv"><div class="deg">BS</div><h3>Software Engineering</h3><div class="school">Sharif University of Technology</div><div class="note">The engineering foundation for everything after</div><div class="yr mono">2005</div></div>
+</div>
+<div class="certs rv">
+<span class="mono">Certifications</span>
+<span class="c panel">Generative AI Overview for Project Managers<small>PMI</small></span>
+<span class="c panel">Prompt Engineering for Project Managers<small>PMI</small></span>
+<span class="c panel">Microsoft Professional Program in AI<small>Coursiv</small></span>
+<span class="c panel">Six Sigma Green Belt<small>LinkedIn</small></span>
+<span class="c panel">PMP<small>in progress</small></span>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<div class="big" data-fill>Services</div>
+<p class="lead rv"><strong>Mohi AI Partners.</strong> AI-powered work, run with enterprise delivery discipline: clear scope, real deadlines, no black box.</p>
+<div class="svc-grid">
+<div class="svc panel rv" data-tilt><div class="img"><img src="img/samples/ai-agents.jpg" alt="" loading="lazy"></div><div class="body"><span class="n">/01</span><h3>AI agents &amp; automation</h3><p>Agents that take over scheduling, follow-ups, data entry and common questions.</p></div></div>
+<div class="svc panel rv" data-tilt><div class="img"><img src="img/samples/ai-training.jpg" alt="" loading="lazy"></div><div class="body"><span class="n">/02</span><h3>AI training &amp; expert data</h3><p>Expert workflow recordings, task specs and quality-reviewed training data.</p></div></div>
+<div class="svc panel rv" data-tilt><div class="img"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164024_f300355a-d0cd-405f-9a6d-d98e5ea2f3f9.png" alt="" loading="lazy"></div><div class="body"><span class="n">/03</span><h3>Website design</h3><p>On-brand sites, from one landing page to a full business site, built fast.</p></div></div>
+<div class="svc panel rv" data-tilt><div class="img"><img src="img/video-creation-sample.jpg" alt="" loading="lazy"></div><div class="body"><span class="n">/04</span><h3>Video creation</h3><p>Social, ad and product video without the cost of a production crew.</p></div></div>
+<div class="svc panel rv" data-tilt><div class="img"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164101_f424e246-ae0c-4dc9-924f-b704f5fc2c00.png" alt="" loading="lazy"></div><div class="body"><span class="n">/05</span><h3>Image editing</h3><p>Product cleanup, backgrounds, compositing and batch catalog edits.</p></div></div>
+<div class="svc panel start rv"><div class="body"><span class="n">Start here</span><h3>Not sure what you need?</h3><p style="margin-bottom:22px;">A free intro call is the fastest way to find where AI will actually save you time.</p><a class="pill" href="#contact">Book a free consult</a></div></div>
 </div>
 </div>
 </section>
 
 <section id="portfolio">
 <div class="wrap">
-<span class="eyebrow mono">What I Make</span>
-<h2 class="display">Images.<br>Video.<br>Websites.</h2>
-<p class="lede script" style="font-size:28px;margin:18px 0 0;color:var(--olive-deep);">You'd rather be running your business than wrestling with Canva.</p>
-<p class="section-head" style="margin-top:22px;">Every piece is produced with AI tools and finished by hand &mdash; so it looks considered, not automated.</p>
-
-<div class="collage">
-<div class="collage-item">
-<img src="img/samples/candle-before-after-composite.jpg" alt="" loading="lazy">
-<div class="collage-cap">Image Editing</div>
+<div class="big" data-fill>Work</div>
+<div class="work">
+<div class="panel rv"><img src="img/samples/candle-before-after-composite.jpg" alt="Candle product image, before and after editing" loading="lazy"><div class="mono">Image editing</div></div>
+<div class="panel rv"><video src="video/video-creation-sample.mp4" poster="img/video-creation-sample.jpg" autoplay muted loop playsinline></video><div class="mono">Video creation</div></div>
+<div class="panel rv"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164024_f300355a-d0cd-405f-9a6d-d98e5ea2f3f9.png" alt="Website design sample" loading="lazy"><div class="mono">Website design</div></div>
 </div>
-<div class="collage-item">
-<video src="video/video-creation-sample.mp4" poster="img/video-creation-sample.jpg" autoplay muted loop playsinline></video>
-<div class="collage-cap">Video Creation</div>
+<div class="split">
+<div class="rv">
+<span class="tag">See the difference</span>
+<h3>Drag to compare a real retouch</h3>
+<p>Real product retouching, side by side. Drag the slider, or use your arrow keys.</p>
+<a class="link" href="work/index.html">See more sample work &rarr;</a>
 </div>
-<div class="collage-item">
-<img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164024_f300355a-d0cd-405f-9a6d-d98e5ea2f3f9.png" alt="" loading="lazy">
-<div class="collage-cap">Website Design</div>
+<div class="compare rv" id="compare" tabindex="0" role="slider" aria-label="Before and after image comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+<img src="img/samples/eclat-after.jpg" alt="After retouching" draggable="false">
+<img class="before" id="cmpBefore" src="img/samples/eclat-before.jpg" alt="Before retouching" draggable="false">
+<span class="t l">Before</span><span class="t r">After</span>
+<div class="handle" id="cmpHandle"></div>
 </div>
-</div>
-<a class="olive-link" href="work/index.html" style="display:inline-block;margin-top:36px;">See more sample work &rarr;</a>
-</div>
-</section>
-
-<section class="tight">
-<div class="wrap">
-<div class="section-head">
-<span class="eyebrow mono">See The Difference</span>
-<h2 class="display" style="font-size:clamp(32px,4.6vw,52px);">Drag to compare</h2>
-<p>Real product retouching, side by side &mdash; drag the slider to see the edit.</p>
-</div>
-<div class="compare-wrap" id="compareSlider" tabindex="0" role="slider" aria-label="Before and after image comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-<img class="compare-after" src="img/samples/eclat-after.jpg" alt="After retouching" draggable="false">
-<img class="compare-before" id="compareBeforeImg" src="img/samples/eclat-before.jpg" alt="Before retouching" draggable="false">
-<span class="compare-tag before">Before</span>
-<span class="compare-tag after">After</span>
-<div class="compare-handle" id="compareHandle"></div>
-</div>
-</div>
-</section>
-
-<section class="olive-block">
-<div class="wrap olive-grid">
-<div>
-<span class="eyebrow mono" style="color:var(--ink);">How It Works</span>
-<h2 class="display">A process,<br>not a favor.</h2>
-<p>I use the same project-management discipline I brought to enterprise transformation &mdash; clear scope, real deadlines, structured revisions &mdash; paired with modern AI tools, so you always know what's happening and when it lands.</p>
-<a class="olive-link" href="#approach">See how I work &rarr;</a>
-</div>
-<div class="tilt-pair">
-<img class="t1" src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164024_f89ba5e1-206c-4f45-bb31-2528baee389e.png" alt="">
-<img class="t2" src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164024_f300355a-d0cd-405f-9a6d-d98e5ea2f3f9.png" alt="">
 </div>
 </div>
 </section>
 
 <section id="approach">
 <div class="wrap">
-<div class="section-head">
-<span class="eyebrow mono">How I Work</span>
-<h2 class="display" style="font-size:clamp(32px,4.6vw,52px);">A simple, practical process</h2>
-<p>No jargon, no hundred-page decks &mdash; a clear path from where you are to results.</p>
-</div>
-<div class="steps">
-<div class="step">
-<div class="idx">01</div>
-<h4>Discovery Call</h4>
-<p>A free conversation about your business, your brand, and what you actually need produced.</p>
-</div>
-<div class="step">
-<div class="idx">02</div>
-<h4>Scope &amp; Samples</h4>
-<p>A clear quote and timeline, plus a quick sample on real assets so you know what to expect.</p>
-</div>
-<div class="step">
-<div class="idx">03</div>
-<h4>Production</h4>
-<p>I edit, generate, and build &mdash; with structured check-ins, not a black box.</p>
-</div>
-<div class="step">
-<div class="idx">04</div>
-<h4>Delivery &amp; Revisions</h4>
-<p>Final files, handed off in the format you need, with a revision round built in.</p>
-</div>
+<span class="tag rv">How I work</span>
+<h2 class="rv" style="font-size:clamp(30px,3.8vw,46px);margin-bottom:56px;">A simple, practical process</h2>
+<div class="steps" id="steps">
+<div class="step rv"><div class="dot">1</div><h3>Discovery call</h3><p>A free conversation about your business and what you need.</p></div>
+<div class="step rv"><div class="dot">2</div><h3>Scope &amp; sample</h3><p>A clear quote and timeline, plus a quick sample on your assets.</p></div>
+<div class="step rv"><div class="dot">3</div><h3>Build</h3><p>I edit, generate and build, with regular check-ins.</p></div>
+<div class="step rv"><div class="dot">4</div><h3>Deliver &amp; refine</h3><p>Final files in your format, with a revision round built in.</p></div>
 </div>
 </div>
 </section>
 
-<section id="background" class="tight" style="background:var(--cream-soft);">
+<section id="testimonials" style="padding-top:20px;">
 <div class="wrap">
-<div class="pullquote">
-<span class="eyebrow mono">Because Your Time Is Worth More</span>
-<h2 class="display" style="font-size:clamp(32px,4.6vw,52px);">Your time should go <span class="script">actually</span><br>into the work &mdash; not the editing.</h2>
+<span class="tag rv">Client feedback</span>
+<h2 class="rv" style="font-size:clamp(30px,3.8vw,46px);margin-bottom:40px;">What clients are saying</h2>
+<div class="quotes">
+<div class="quote panel rv"><div class="q">&ldquo;</div><p>What stood out to me was the combination of creativity and organization. The website work was approached with a clear process, thoughtful communication, and attention to the overall brand experience. I appreciated having clear expectations around the scope, timeline, and revisions instead of dealing with unnecessary complexity. Mohi AI Partners is worth considering for businesses that want a professional online presence and a more streamlined creative process.</p><div class="mono">Website design client</div></div>
+<div class="quote panel rv"><div class="q">&ldquo;</div><p>Working with Mohi AI Partners made creating marketing content feel much more manageable. I appreciated the creative approach, responsiveness, and willingness to understand what I was trying to communicate. The video content had a polished, professional feel, and the process was much less complicated than I expected. I'd recommend this service to business owners who need quality content but don't have a full marketing team.</p><div class="mono">Video creation client</div></div>
+<div class="quote panel rv"><div class="q">&ldquo;</div><p>I needed better product images for my online store and wanted something that looked professional without spending a fortune on a traditional photoshoot. The process was straightforward, communication was clear, and the final images looked clean and polished. I especially appreciated the attention to detail and how the visuals stayed consistent with my brand. A great option for small businesses looking to improve their online presence.</p><div class="mono">Image editing client</div></div>
 </div>
-<div class="bio-grid">
-<div class="bio-copy">
-<div class="portrait-row">
-<img src="img/maryam-portrait-web.jpg" alt="Maryam Mohi, founder of Mohi AI Partners">
-<div>
-<div class="pname">Maryam Mohi</div>
-<div class="prole">Founder, Mohi AI&nbsp;Partners</div>
-</div>
-</div>
-<p>I'm Maryam Mohi &mdash; an enterprise transformation program manager turned AI-powered creative producer, with a technical background in software engineering and computer networks. Over 10+ years I led large-scale operating model redesign and digital modernization at organizations including Bank of America, Citigroup, and JPMorgan Chase, generating $3M+ in measurable cost savings through automation and process transformation.</p>
-<p>That same rigor &mdash; clear scope, governed delivery, real adoption &mdash; is what I bring to image editing, video, and website work: fast, considered, and finished.</p>
-<p>I also do hands-on expert AI training &mdash; recording real professional workflows, writing task specs, and producing quality-reviewed data that AI agents learn from (what the industry calls expert demonstration data). It's the same translation-of-expertise-into-systems work, just pointed at a different output.</p>
-</div>
-<div>
-<div class="cred-group">
-<div class="cred-label">Education</div>
-<ul class="cred-list">
-<li><span class="name">MBA, C.T. Bauer College of Business</span><span class="meta">Univ. of Houston</span></li>
-<li><span class="name">MS, Computer &amp; Telecommunication Networks</span><span class="meta">Sharif Univ. of Tech.</span></li>
-<li><span class="name">BS, Software Engineering</span><span class="meta">Sharif Univ. of Tech.</span></li>
-</ul>
-</div>
-<div class="cred-group">
-<div class="cred-label">AI &amp; Automation Credentials</div>
-<ul class="cred-list">
-<li><span class="name">Prompt Engineering</span><span class="meta">PMI</span></li>
-<li><span class="name">Generative AI Overview</span><span class="meta">PMI</span></li>
-<li><span class="name">Microsoft Professional Program in AI</span><span class="meta">Coursiv</span></li>
-<li><span class="name">Generative AI Fundamentals</span><span class="meta">Coursework</span></li>
-<li><span class="name">RPA &amp; Enterprise Automation Strategy</span><span class="meta">Applied</span></li>
-<li><span class="name">AI Trainer / Annotator</span><span class="meta">Mercor (Project Odin)</span></li>
-<li><span class="name">AI Trainer</span></li>
-</ul>
-</div>
-<div class="cred-group">
-<div class="cred-label">Enterprise Track Record</div>
-<ul class="cred-list">
-<li><span class="name">Program &amp; Transformation Manager</span><span class="meta">Bank of America</span></li>
-<li><span class="name">PMO Manager, Portfolio Governance</span><span class="meta">Citigroup</span></li>
-<li><span class="name">Business Analyst, Compliance Automation</span><span class="meta">JPMorgan Chase</span></li>
-</ul>
-</div>
-</div>
+<div class="blog panel rv" style="margin-top:56px;">
+<div><span class="mono" style="color:var(--accent);">From the blog</span><h3>What Expert AI Training Actually Looks Like</h3><p>What expert AI training involves, who it's a fit for, and how it helps AI agents get better at real work.</p></div>
+<a class="pill ghost" href="blog/post-3.html">Read the post</a>
 </div>
 </div>
 </section>
 
-<section id="testimonials" class="tight">
+<section class="cta" id="contact">
 <div class="wrap">
-<div class="section-head">
-<span class="eyebrow mono">Client Feedback</span>
-<h2 class="display" style="font-size:clamp(32px,4.6vw,52px);">What clients are saying</h2>
-</div>
-<div class="testimonials">
-<div class="testimonial">
-<div class="quote-mark">&ldquo;</div>
-<p>What stood out to me was the combination of creativity and organization. The website work was approached with a clear process, thoughtful communication, and attention to the overall brand experience. I appreciated having clear expectations around the scope, timeline, and revisions instead of dealing with unnecessary complexity. Mohi AI Partners is worth considering for businesses that want a professional online presence and a more streamlined creative process.</p>
-<div class="by-row"><div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6.2" cy="6.5" r=".6" fill="currentColor" stroke="none"/><circle cx="8.4" cy="6.5" r=".6" fill="currentColor" stroke="none"/></svg></div><div class="by">Website Design Client</div></div>
-</div>
-<div class="testimonial">
-<div class="quote-mark">&ldquo;</div>
-<p>Working with Mohi AI Partners made creating marketing content feel much more manageable. I appreciated the creative approach, responsiveness, and willingness to understand what I was trying to communicate. The video content had a polished, professional feel, and the process was much less complicated than I expected. I'd recommend this service to business owners who need quality content but don't have a full marketing team.</p>
-<div class="by-row"><div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10.2 8.4l5.8 3.6-5.8 3.6V8.4z" fill="currentColor" stroke="none"/></svg></div><div class="by">Video Creation Client</div></div>
-</div>
-<div class="testimonial">
-<div class="quote-mark">&ldquo;</div>
-<p>I needed better product images for my online store and wanted something that looked professional without spending a fortune on a traditional photoshoot. The process was straightforward, communication was clear, and the final images looked clean and polished. I especially appreciated the attention to detail and how the visuals stayed consistent with my brand. A great option for small businesses looking to improve their online presence.</p>
-<div class="by-row"><div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.4"/><path d="M21 15l-5-5L5 20"/></svg></div><div class="by">Image Editing Client</div></div>
-</div>
-</div>
+<h2 class="rv">Let's talk about <span class="out">what AI can do</span> for you.</h2>
+<p class="rv">Whether you need an AI agent, a website or content, start with a free, no-pressure conversation.</p>
+<div class="ctas rv"><a class="pill" href="mailto:mohimaryam@gmail.com?subject=Free%20Consult%20Request">Email me</a></div>
+<span class="mono rv">mohimaryam@gmail.com</span>
 </div>
 </section>
-
-<section class="fullbleed" style="background-image:url('https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164023_d11636d5-7622-4e9a-bca2-eedf05b0e81e.png');">
-<div class="wrap fullbleed-inner">
-<span class="script">fast, polished &amp; on&#8209;brand</span>
-<p>No agency retainer, no months-long timeline &mdash; a clear scope, a real deadline, and a finished asset you can actually use.</p>
-</div>
-</section>
-
-<section class="tight">
-<div class="wrap">
-<div class="section-head">
-<span class="eyebrow mono">Insights</span>
-<h2 class="display" style="font-size:clamp(28px,4vw,42px);">From the blog</h2>
-</div>
-<div class="blog-teaser">
-<div>
-<div class="post-date mono">Latest Post</div>
-<h3>What Expert AI Training Actually Looks Like</h3>
-<p>What expert AI training / agentic training data work actually involves, who it's a fit for, and how it connects to AI agents getting better at real work.</p>
-</div>
-<a class="btn btn-outline" href="blog/post-3.html">Read the Post</a>
-</div>
-</div>
-</section>
-
-<section id="contact">
-<div class="wrap">
-<div class="cta-panel">
-<div>
-<h2 class="display" style="font-size:clamp(30px,4.4vw,48px);">Let's get your business working harder.</h2>
-<p>Book a free intro consult &mdash; a clear conversation about your images, video, website, or AI automation, no pressure.</p>
-</div>
-<a class="btn btn-on-dark" href="mailto:mohimaryam@gmail.com?subject=Free%20AI%20Consult%20Request">Book a Free Consult</a>
-</div>
-</div>
-</section>
+</main>
 
 <footer>
-<div class="wrap footer-row">
-<p>&copy; <span id="year"></span> Mohi AI Partners &mdash; Maryam Mohi</p>
-<div class="footer-links">
-<a href="#" id="fb-link" target="_blank" rel="noopener">Facebook</a>
-<a href="mailto:mohimaryam@gmail.com">Email</a>
-<a href="blog/index.html">Blog</a>
-</div>
+<div class="wrap frow">
+<span>&copy; <span id="year">2026</span> Mohi AI Partners &middot; Maryam Mohi &middot; Potomac, MD</span>
+<nav><a href="mailto:mohimaryam@gmail.com">Email</a><a href="work/index.html">Portfolio</a><a href="blog/index.html">Blog</a></nav>
 </div>
 </footer>
 
 <script>
+{
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.getElementById('year').textContent = new Date().getFullYear();
 
-(function(){
-var btn = document.getElementById('menuBtn');
-var overlay = document.getElementById('navOverlay');
-var closeBtn = document.getElementById('navClose');
-function open(){ overlay.classList.add('open'); btn.classList.add('open'); document.body.style.overflow='hidden'; }
-function close(){ overlay.classList.remove('open'); btn.classList.remove('open'); document.body.style.overflow=''; }
-btn.addEventListener('click', function(){ overlay.classList.contains('open') ? close() : open(); });
-closeBtn.addEventListener('click', close);
-overlay.querySelectorAll('[data-close]').forEach(function(a){ a.addEventListener('click', close); });
-document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
-})();
+const btn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+btn.addEventListener('click', () => { const o = links.classList.toggle('open'); btn.setAttribute('aria-expanded', o); });
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { links.classList.remove('open'); btn.setAttribute('aria-expanded', false); }));
 
-(function(){
-var wrap = document.getElementById('compareSlider');
-if(!wrap) return;
-var beforeImg = document.getElementById('compareBeforeImg');
-var handle = document.getElementById('compareHandle');
-var dragging = false;
-function setPos(pct){
-pct = Math.max(0, Math.min(100, pct));
-beforeImg.style.clipPath = 'inset(0 ' + (100 - pct) + '% 0 0)';
-handle.style.left = pct + '%';
-wrap.setAttribute('aria-valuenow', Math.round(pct));
-}
-function posFromEvent(e){
-var rect = wrap.getBoundingClientRect();
-var x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
-return (x / rect.width) * 100;
-}
-wrap.addEventListener('pointerdown', function(e){
-dragging = true;
-setPos(posFromEvent(e));
-if (wrap.setPointerCapture) wrap.setPointerCapture(e.pointerId);
+const countUp = el => {
+  const end = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+  if (reduce) return;
+  const t0 = performance.now(), dur = 1400;
+  const tick = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = pre + Math.round(end * e) + suf; if (k < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+};
+const revealObs = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(countUp);
+  revealObs.unobserve(e.target);
+}), { threshold: .12 });
+document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = ((i % 4) * 70) + 'ms'; revealObs.observe(el); });
+
+const fills = [...document.querySelectorAll('[data-fill]')], steps = document.getElementById('steps');
+const onScroll = () => {
+  const vh = innerHeight;
+  fills.forEach(el => { const r = el.getBoundingClientRect(); const p = Math.max(0, Math.min(1, (vh * .92 - r.top) / (vh * .55))); el.style.setProperty('--p', reduce ? 1 : p.toFixed(3)); });
+  const r = steps.getBoundingClientRect(); steps.style.setProperty('--p', Math.max(0, Math.min(1, (vh * .85 - r.top) / (vh * .5))).toFixed(3));
+};
+addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
+
+const idx = [...document.querySelectorAll('#sideIndex a')];
+const secs = idx.map(a => document.querySelector(a.getAttribute('href')));
+const idxObs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { const i = secs.indexOf(e.target); idx.forEach((a, j) => a.classList.toggle('on', i === j)); }
+}), { rootMargin: '-45% 0px -50% 0px' });
+secs.forEach(s => s && idxObs.observe(s));
+
+if (!reduce && matchMedia('(hover:hover)').matches) document.querySelectorAll('[data-tilt]').forEach(c => {
+  c.addEventListener('mousemove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = `perspective(800px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-4px)`; });
+  c.addEventListener('mouseleave', () => { c.style.transform = ''; });
 });
-wrap.addEventListener('pointermove', function(e){ if (dragging) setPos(posFromEvent(e)); });
-wrap.addEventListener('pointerup', function(){ dragging = false; });
-wrap.addEventListener('pointerleave', function(){ dragging = false; });
-wrap.addEventListener('keydown', function(e){
-var current = parseFloat(wrap.getAttribute('aria-valuenow')) || 50;
-if (e.key === 'ArrowLeft'){ setPos(current - 5); e.preventDefault(); }
-if (e.key === 'ArrowRight'){ setPos(current + 5); e.preventDefault(); }
-});
+
+const cmp = document.getElementById('compare'), before = document.getElementById('cmpBefore'), handle = document.getElementById('cmpHandle');
+let drag = false;
+const setPos = p => { p = Math.max(0, Math.min(100, p)); before.style.clipPath = `inset(0 ${100 - p}% 0 0)`; handle.style.left = p + '%'; cmp.setAttribute('aria-valuenow', Math.round(p)); };
+const pos = e => { const r = cmp.getBoundingClientRect(); return (e.clientX - r.left) / r.width * 100; };
+cmp.addEventListener('pointerdown', e => { drag = true; setPos(pos(e)); if (cmp.setPointerCapture) cmp.setPointerCapture(e.pointerId); });
+cmp.addEventListener('pointermove', e => { if (drag) setPos(pos(e)); });
+cmp.addEventListener('pointerup', () => { drag = false; });
+cmp.addEventListener('pointerleave', () => { drag = false; });
+cmp.addEventListener('keydown', e => { const c = +cmp.getAttribute('aria-valuenow') || 50; if (e.key === 'ArrowLeft') { setPos(c - 5); e.preventDefault(); } if (e.key === 'ArrowRight') { setPos(c + 5); e.preventDefault(); } });
 setPos(50);
-})();
+
+const sky = document.getElementById('sky'), sx = sky.getContext('2d');
+let stars = [], W = 0, H = 0;
+const sizeSky = () => {
+  const d = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight;
+  sky.width = W * d; sky.height = H * d; sx.setTransform(d, 0, 0, d, 0, 0);
+  const n = Math.round(W * H / 9000);
+  stars = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.3 + .3, vx: (Math.random() - .5) * .08, vy: (Math.random() - .5) * .08, a: Math.random() * .5 + .2 }));
+};
+sizeSky(); addEventListener('resize', sizeSky);
+let mx = -999, my = -999;
+addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; }, { passive: true });
+const drawSky = () => {
+  sx.clearRect(0, 0, W, H);
+  for (const s of stars) {
+    if (!reduce) { s.x += s.vx; s.y += s.vy; if (s.x < 0) s.x = W; if (s.x > W) s.x = 0; if (s.y < 0) s.y = H; if (s.y > H) s.y = 0; }
+    const d = Math.hypot(s.x - mx, s.y - my);
+    if (d < 140) { sx.strokeStyle = `rgba(11,110,115,${(1 - d / 140) * .5})`; sx.lineWidth = .7; sx.beginPath(); sx.moveTo(s.x, s.y); sx.lineTo(mx, my); sx.stroke(); }
+    sx.fillStyle = `rgba(29,34,56,${s.a*.55})`; sx.beginPath(); sx.arc(s.x, s.y, s.r, 0, 6.283); sx.fill();
+  }
+  if (!reduce) requestAnimationFrame(drawSky);
+};
+drawSky();
+
+const g = document.getElementById('graph'), gx = g.getContext('2d');
+const items = [
+  ['13 yrs transformation', 0], ['Strategy', 0], ['$3M+ saved', 0], ['100+ projects', 0],
+  ['MBA', 1], ['MS Networks', 1], ['BS Software Eng.', 1],
+  ['Mercor', 2], ['Micro1', 2], ['LinkedIn AI', 2], ['AI agents', 2],
+  ['Websites', 3], ['Video', 3], ['Imagery', 3]
+];
+const colors = ['#1D2238', '#2B3559', '#0B6E73', '#7A3345'];
+let nodes = [], gw = 0, gh = 0, gm = { x: -999, y: -999 }, hover = -1;
+const t0 = performance.now();
+const sizeGraph = () => {
+  const r = g.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1);
+  gw = r.width; gh = r.height; g.width = gw * d; g.height = gh * d; gx.setTransform(d, 0, 0, d, 0, 0);
+  nodes = items.map(([label, grp], i) => {
+    const ang = (i / items.length) * Math.PI * 2 - Math.PI / 2, rad = (i % 2 ? .25 : .34) * Math.min(gw, gh);
+    return { label, grp, bx: gw / 2 + Math.cos(ang) * rad, by: gh / 2 + Math.sin(ang) * rad, ph: Math.random() * 6.28, x: 0, y: 0 };
+  });
+};
+sizeGraph(); addEventListener('resize', sizeGraph);
+g.addEventListener('pointermove', e => { const r = g.getBoundingClientRect(); gm = { x: e.clientX - r.left, y: e.clientY - r.top }; });
+g.addEventListener('pointerleave', () => { gm = { x: -999, y: -999 }; });
+const drawGraph = now => {
+  const t = (now - t0) / 1000, cx = gw / 2, cy = gh / 2, fs = Math.max(10.5, Math.min(13, gw / 46));
+  gx.clearRect(0, 0, gw, gh);
+  hover = -1; let best = 60;
+  nodes.forEach((n, i) => {
+    const dx = reduce ? 0 : Math.sin(t * .6 + n.ph) * 8, dy = reduce ? 0 : Math.cos(t * .5 + n.ph) * 8;
+    let x = n.bx + dx, y = n.by + dy;
+    const d = Math.hypot(x - gm.x, y - gm.y);
+    if (d < 90) { x += (gm.x - x) * .18; y += (gm.y - y) * .18; }
+    n.x = x; n.y = y; if (d < best) { best = d; hover = i; }
+  });
+  nodes.forEach((a, i) => nodes.forEach((b, j) => {
+    if (j <= i || a.grp !== b.grp) return;
+    gx.strokeStyle = 'rgba(29,34,56,.12)'; gx.lineWidth = 1; gx.beginPath(); gx.moveTo(a.x, a.y); gx.lineTo(b.x, b.y); gx.stroke();
+  }));
+  nodes.forEach((n, i) => {
+    const on = hover >= 0 && nodes[hover].grp === n.grp;
+    gx.strokeStyle = on ? '#0B6E73' : 'rgba(29,34,56,.32)'; gx.lineWidth = on ? 1.4 : 1;
+    gx.beginPath(); gx.moveTo(cx, cy); gx.lineTo(n.x, n.y); gx.stroke();
+    if (!reduce) { const k = (t * .25 + i * .13) % 1; gx.fillStyle = on ? '#0B6E73' : 'rgba(29,34,56,.7)'; gx.fillRect(cx + (n.x - cx) * k - 1.5, cy + (n.y - cy) * k - 1.5, 3, 3); }
+  });
+  gx.font = `500 ${fs}px "IBM Plex Mono", monospace`; gx.textBaseline = 'middle';
+  nodes.forEach(n => {
+    const on = hover >= 0 && nodes[hover].grp === n.grp, s = on ? 12 : 9;
+    gx.fillStyle = on ? colors[n.grp] : '#F6F3F1'; gx.strokeStyle = colors[n.grp]; gx.lineWidth = 1.2;
+    gx.fillRect(n.x - s / 2, n.y - s / 2, s, s); gx.strokeRect(n.x - s / 2, n.y - s / 2, s, s);
+    const right = n.x >= cx; gx.textAlign = right ? 'left' : 'right';
+    gx.fillStyle = on ? '#1D2238' : 'rgba(29,34,56,.78)'; gx.fillText(n.label, n.x + (right ? 12 : -12), n.y);
+  });
+  gx.strokeStyle = '#0B6E73'; gx.lineWidth = 1.2; gx.beginPath(); gx.arc(cx, cy, 34 + (reduce ? 0 : Math.sin(t * 1.5) * 3), 0, 6.283); gx.stroke();
+  gx.fillStyle = '#1D2238'; gx.beginPath(); gx.arc(cx, cy, 24, 0, 6.283); gx.fill();
+  gx.fillStyle = '#F6F3F1'; gx.textAlign = 'center'; gx.font = `600 ${fs + 2}px "Inter Tight", sans-serif`; gx.fillText('MM', cx, cy + 1);
+  g.style.cursor = hover >= 0 ? 'pointer' : 'crosshair';
+  if (!reduce) requestAnimationFrame(drawGraph);
+};
+requestAnimationFrame(drawGraph);
+const groupTarget = ['#experience', '#education', '#ai-work', '#services'];
+g.addEventListener('click', () => { if (hover >= 0) document.querySelector(groupTarget[nodes[hover].grp]).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); });
+}
 </script>
 </body>
 </html>
