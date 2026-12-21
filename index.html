@@ -244,12 +244,15 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:64
 @media (max-width:1239px){.index{display:none;}}
 @media (min-width:1240px){main,footer{padding-left:190px;}}
 
-.hero{position:relative;isolation:isolate;color:var(--cream);min-height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;max-width:1280px;margin:0 auto;padding:60px 28px 40px;}
-.hero h1{font-size:clamp(42px,6vw,84px);font-weight:600;margin-bottom:26px;}
+.hero{position:relative;isolation:isolate;color:var(--cream);min-height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy map" "actions map";grid-template-rows:auto 1fr;align-content:center;align-items:end;column-gap:24px;row-gap:0;max-width:1280px;margin:0 auto;padding:60px 28px 40px;}
+.hero-copy{grid-area:copy;}.hero-actions{grid-area:actions;align-self:start;}.hero .graph-box{grid-area:map;align-self:center;}
+.hero h1{font-size:clamp(46px,6.6vw,92px);font-weight:800;letter-spacing:-.035em;line-height:1;margin-bottom:22px;}
+.hero h1 .who{display:block;font-family:var(--mono);font-size:clamp(13px,1.1vw,15px);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--turq);margin-bottom:16px;}
+.hero .sub{font-size:clamp(18px,1.7vw,22px);font-weight:400;color:var(--cream);margin:0 0 14px;max-width:560px;}
 .hero::before{content:"";position:absolute;top:0;bottom:0;left:-100vw;right:-100vw;z-index:-1;background:radial-gradient(520px 420px at 78% 50%,rgba(31,181,172,.22),transparent 70%),radial-gradient(420px 320px at 12% 85%,rgba(255,111,97,.12),transparent 70%),var(--night);}
 .hero .tag{color:var(--turq);}
 .hero h1 .out{color:var(--cream);-webkit-text-stroke:0;display:block;}
-.hero h1 .fill{display:block;background:linear-gradient(90deg,var(--saffron) 0 50%,transparent 50%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px var(--saffron);animation:fillIn 1.6s .4s cubic-bezier(.6,0,.2,1) forwards;}
+.hero h1 .fill{display:block;background:linear-gradient(90deg,var(--saffron) 0 50%,transparent 50%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px var(--saffron);padding-bottom:.06em;animation:fillIn 1.6s .4s cubic-bezier(.6,0,.2,1) forwards;}
 .hero p{font-size:clamp(17px,1.5vw,20px);color:rgba(244,239,230,.78);max-width:540px;margin:0 0 34px;}
 .hero .pill.ghost{color:var(--turq)!important;border-color:var(--turq);}
 .hero .pill.ghost:hover{background:var(--turq);color:var(--night)!important;}
@@ -262,7 +265,7 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:64
 .graph-box{position:relative;aspect-ratio:1/1;width:100%;max-width:620px;justify-self:end;}
 #graph{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:pan-y;}
 .graph-cap{position:absolute;bottom:0;right:0;font-family:var(--mono);font-size:12px;color:rgba(244,239,230,.5);}
-@media (max-width:900px){.hero{grid-template-columns:1fr;min-height:0;padding-top:48px;}.graph-box{max-width:480px;justify-self:center;}}
+@media (max-width:900px){.hero{grid-template-columns:1fr;grid-template-areas:"copy" "map" "actions";grid-template-rows:auto;min-height:0;padding-top:48px;}.hero p{margin-bottom:18px;}.graph-box{max-width:480px;justify-self:center;margin-bottom:24px;}.hero h1 .fill{font-size:clamp(44px,13vw,72px);}}
 
 .big{font-size:clamp(60px,13vw,190px);font-weight:500;letter-spacing:-.045em;line-height:.95;color:transparent;-webkit-text-stroke:1.2px var(--ink);background:linear-gradient(90deg,var(--ink) 0 calc(var(--p,0)*100%),transparent calc(var(--p,0)*100%));-webkit-background-clip:text;background-clip:text;margin:0 0 56px -4px;white-space:nowrap;padding-bottom:.08em;}
 
@@ -432,19 +435,21 @@ footer{border-top:1px solid var(--faint);padding:30px 0 40px;}
 
 <main>
 <section class="hero" id="top">
-<div>
-<span class="tag">Maryam Mohi &middot; Founder, Mohi AI Partners</span>
-<h1><span class="out">13 years of transformation.</span><span class="fill">Now working on AI every day.</span></h1>
+<div class="hero-copy">
+<h1><span class="who">Maryam Mohi &middot; Founder</span><span class="fill">Mohi AI Partners</span></h1>
+<p class="sub">13 years of transformation. Now working on AI every day.</p>
 <p>I spent 13 years leading transformation and strategy for Fortune 500 organizations. Today I train and evaluate models for leading AI companies, and build AI agents, websites, video and imagery for businesses.</p>
+</div>
+<div class="graph-box">
+<canvas id="graph" aria-label="Interactive map connecting Maryam's experience, education and AI work"></canvas>
+<span class="graph-cap">hover the map &middot; click a node to jump</span>
+</div>
+<div class="hero-actions">
 <div class="ctas">
 <a class="pill" href="#contact">Book a free consult</a>
 <a class="pill ghost" href="#experience">See highlights</a>
 </div>
 <div class="chips"><span>MBA &middot; MS &middot; BS</span><span>13 yrs transformation &amp; strategy</span><span>Mercor &middot; Micro1 &middot; LinkedIn AI</span></div>
-</div>
-<div class="graph-box">
-<canvas id="graph" aria-label="Interactive map connecting Maryam's experience, education and AI work"></canvas>
-<span class="graph-cap">hover the map &middot; click a node to jump</span>
 </div>
 </section>
 
@@ -683,22 +688,37 @@ cmp.addEventListener('keydown', e => { const c = +cmp.getAttribute('aria-valueno
 setPos(50);
 
 const sky = document.getElementById('sky'), sx = sky.getContext('2d');
+const touchDev = matchMedia('(hover: none), (pointer: coarse)').matches;
 let stars = [], W = 0, H = 0;
 const sizeSky = () => {
   const d = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight;
   sky.width = W * d; sky.height = H * d; sx.setTransform(d, 0, 0, d, 0, 0);
-  const n = Math.round(W * H / 9000);
+  const n = Math.round(W * H / (touchDev ? 5200 : 9000));
   stars = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.3 + .3, vx: (Math.random() - .5) * .08, vy: (Math.random() - .5) * .08, a: Math.random() * .5 + .2 }));
 };
 sizeSky(); addEventListener('resize', sizeSky);
-let mx = -999, my = -999;
-addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; }, { passive: true });
+let mx = -999, my = -999, glow = 1, lastY = scrollY, lastAct = 0;
+addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; glow = 1; }, { passive: true });
+if (touchDev) {
+  // On phones there is no cursor: follow the finger, and while scrolling sweep a point across the screen so the web lights up the same way.
+  const onTouch = e => { const t = e.touches[0]; if (t) { mx = t.clientX; my = t.clientY; glow = 1; lastAct = performance.now(); } };
+  addEventListener('touchstart', onTouch, { passive: true });
+  addEventListener('touchmove', onTouch, { passive: true });
+  addEventListener('scroll', () => {
+    const dy = scrollY - lastY; lastY = scrollY; const now = performance.now();
+    if (now - lastAct > 120 || mx < 0) { mx = W * (.5 + .35 * Math.sin(scrollY / 260)); my = H * (dy > 0 ? .62 : .38); }
+    else { my = Math.max(0, Math.min(H, my - dy * .15)); }
+    glow = 1; lastAct = now;
+  }, { passive: true });
+}
 const drawSky = () => {
   sx.clearRect(0, 0, W, H);
+  if (touchDev && performance.now() - lastAct > 350) glow = Math.max(0, glow - .025);
+  const R = touchDev ? 170 : 140;
   for (const s of stars) {
     if (!reduce) { s.x += s.vx; s.y += s.vy; if (s.x < 0) s.x = W; if (s.x > W) s.x = 0; if (s.y < 0) s.y = H; if (s.y > H) s.y = 0; }
     const d = Math.hypot(s.x - mx, s.y - my);
-    if (d < 140) { sx.strokeStyle = `rgba(11,110,115,${(1 - d / 140) * .5})`; sx.lineWidth = .7; sx.beginPath(); sx.moveTo(s.x, s.y); sx.lineTo(mx, my); sx.stroke(); }
+    if (d < R && glow > 0) { sx.strokeStyle = `rgba(11,110,115,${(1 - d / R) * (touchDev ? .7 : .5) * glow})`; sx.lineWidth = touchDev ? .9 : .7; sx.beginPath(); sx.moveTo(s.x, s.y); sx.lineTo(mx, my); sx.stroke(); }
     sx.fillStyle = `rgba(29,34,56,${s.a*.55})`; sx.beginPath(); sx.arc(s.x, s.y, s.r, 0, 6.283); sx.fill();
   }
   if (!reduce) requestAnimationFrame(drawSky);
