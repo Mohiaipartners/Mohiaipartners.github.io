@@ -340,9 +340,9 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:64
 @media (max-width:960px){.svc-grid{grid-template-columns:1fr 1fr;}}
 @media (max-width:620px){.svc-grid{grid-template-columns:1fr;}}
 
-.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
 .work .panel{padding:8px;}
-.work img,.work video{width:100%;aspect-ratio:4/5;object-fit:cover;}
+.work img,.work video{width:100%;aspect-ratio:4/3;object-fit:cover;}
 .work .mono{padding:12px 6px 4px;color:var(--soft);}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:80px;}
 .split h3{font-size:clamp(26px,3vw,36px);margin-bottom:14px;}
@@ -549,16 +549,20 @@ footer{border-top:1px solid var(--faint);padding:30px 0 40px;}
 <div class="wrap">
 <div class="big" data-fill>Work</div>
 <div class="work">
-<div class="panel rv"><img src="img/samples/candle-before-after-composite.jpg" alt="Candle product image, before and after editing" loading="lazy"><div class="mono">Image editing</div></div>
-<div class="panel rv"><video src="video/video-creation-sample.mp4" poster="img/video-creation-sample.jpg" autoplay muted loop playsinline></video><div class="mono">Video creation</div></div>
+<div class="panel rv"><img src="img/samples/ai-agents.jpg" alt="AI agent workflow that sorts customer messages and sends replies" loading="lazy"><div class="mono">AI agents &amp; automation</div></div>
+<div class="panel rv"><img src="img/samples/ai-training.jpg" alt="Recording a step-by-step expert workflow for AI training" loading="lazy"><div class="mono">AI training &amp; expert data</div></div>
+<div class="panel rv"><a href="blog/post-4.html"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261218_185905_47de6925-561c-4771-86ee-2762645d8488.png" alt="SEO and AI search visibility" loading="lazy"><div class="mono">SEO &amp; GEO: 10-minute self-check &rarr;</div></a></div>
 <div class="panel rv"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3HElLa2toNF7ORULg3GY2Tajusq/hf_20261027_164024_f300355a-d0cd-405f-9a6d-d98e5ea2f3f9.png" alt="Website design sample" loading="lazy"><div class="mono">Website design</div></div>
+<!-- Hidden for now: image editing and video samples -->
+<div class="panel" style="display:none"><img src="img/samples/candle-before-after-composite.jpg" alt="Candle product image, before and after editing" loading="lazy"><div class="mono">Image editing</div></div>
+<div class="panel" style="display:none"><video src="video/video-creation-sample.mp4" poster="img/video-creation-sample.jpg" muted loop playsinline preload="none"></video><div class="mono">Video creation</div></div>
 </div>
-<div class="split">
+<p class="rv" style="margin-top:28px;"><a class="link" href="work/index.html">See more sample work &rarr;</a></p>
+<div class="split" style="display:none">
 <div class="rv">
 <span class="tag">See the difference</span>
 <h3>Drag to compare a real retouch</h3>
 <p>Real product retouching, side by side. Drag the slider, or use your arrow keys.</p>
-<a class="link" href="work/index.html">See more sample work &rarr;</a>
 </div>
 <div class="compare rv" id="compare" tabindex="0" role="slider" aria-label="Before and after image comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
 <img src="img/samples/eclat-after.jpg" alt="After retouching" draggable="false">
