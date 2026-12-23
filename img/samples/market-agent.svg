@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Inter,system-ui,-apple-system,Segoe UI,sans-serif">
+<rect width="800" height="600" fill="#151A33"/>
+<text x="400" y="78" fill="#FF6F61" font-size="32" text-anchor="middle" font-weight="700">Market &amp; competitor agent</text>
+<rect x="70" y="115" width="660" height="88" fill="none" stroke="#1FB5AC" stroke-width="2"/>
+<text x="112" y="171" fill="#1FB5AC" font-size="34" text-anchor="middle" font-weight="700">1</text>
+<text x="155" y="153" fill="#fff" font-size="24" font-weight="700">Finds competitors</text>
+<text x="155" y="183" fill="#C9CCDA" font-size="19">Their best sellers, prices and demand signals</text>
+<rect x="70" y="219" width="660" height="88" fill="none" stroke="#1FB5AC" stroke-width="2"/>
+<text x="112" y="275" fill="#1FB5AC" font-size="34" text-anchor="middle" font-weight="700">2</text>
+<text x="155" y="257" fill="#fff" font-size="24" font-weight="700">Spots market gaps</text>
+<text x="155" y="287" fill="#C9CCDA" font-size="19">What buyers want that few shops offer</text>
+<rect x="70" y="323" width="660" height="88" fill="none" stroke="#1FB5AC" stroke-width="2"/>
+<text x="112" y="379" fill="#1FB5AC" font-size="34" text-anchor="middle" font-weight="700">3</text>
+<text x="155" y="361" fill="#fff" font-size="24" font-weight="700">Recommends products</text>
+<text x="155" y="391" fill="#C9CCDA" font-size="19">What to make and promote next, with price estimates</text>
+<text x="180" y="498" fill="#fff" font-size="42" text-anchor="middle" font-weight="700">110</text>
+<text x="180" y="530" fill="#9EA3B8" font-size="17" text-anchor="middle">competitors and vendors</text>
+<text x="400" y="498" fill="#fff" font-size="42" text-anchor="middle" font-weight="700">108</text>
+<text x="400" y="530" fill="#9EA3B8" font-size="17" text-anchor="middle">product ideas</text>
+<text x="620" y="498" fill="#fff" font-size="42" text-anchor="middle" font-weight="700">44</text>
+<text x="620" y="530" fill="#9EA3B8" font-size="17" text-anchor="middle">reports so far</text>
+</svg>
