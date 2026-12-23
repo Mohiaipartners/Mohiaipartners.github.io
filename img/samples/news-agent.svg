@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Inter,system-ui,-apple-system,Segoe UI,sans-serif" text-anchor="middle">
+<rect width="800" height="600" fill="#151A33"/>
+<text x="400" y="110" fill="#9EA3B8" font-size="17" letter-spacing="2">5 NEWS SOURCES</text>
+<rect x="151" y="135" width="60" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="181" y="165" fill="#fff" font-size="18">CNN</text>
+<rect x="223" y="135" width="110" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="278" y="165" fill="#fff" font-size="18">Fox News</text>
+<rect x="345" y="135" width="60" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="375" y="165" fill="#fff" font-size="18">WSJ</text>
+<rect x="417" y="135" width="100" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="467" y="165" fill="#fff" font-size="18">Reuters</text>
+<rect x="529" y="135" width="120" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="589" y="165" fill="#fff" font-size="18">Bloomberg</text>
+<text x="400" y="262" fill="#FF6F61" font-size="30" font-weight="700">&#8595; AI news agent &#8595;</text>
+<text x="400" y="300" fill="#C9CCDA" font-size="19">Keeps only today and yesterday</text>
+<text x="400" y="375" fill="#9EA3B8" font-size="17" letter-spacing="2">ONE-PAGE DASHBOARD</text>
+<rect x="161" y="400" width="70" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="196" y="430" fill="#fff" font-size="18">Iran</text>
+<rect x="243" y="400" width="120" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="303" y="430" fill="#fff" font-size="18">Tech &amp; AI</text>
+<rect x="375" y="400" width="80" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="415" y="430" fill="#fff" font-size="18">World</text>
+<rect x="467" y="400" width="60" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="497" y="430" fill="#fff" font-size="18">Art</text>
+<rect x="539" y="400" width="100" height="46" fill="none" stroke="#1FB5AC" stroke-width="2"/><text x="589" y="430" fill="#fff" font-size="18">Markets</text>
+<text x="400" y="510" fill="#C9CCDA" font-size="19">Linked headlines + one-line summaries</text>
+</svg>
