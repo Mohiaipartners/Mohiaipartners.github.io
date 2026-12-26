@@ -732,11 +732,11 @@ if (touchDev) {
 const drawSky = () => {
   sx.clearRect(0, 0, W, H);
   if (touchDev && performance.now() - lastAct > 350) glow = Math.max(0, glow - .025);
-  const R = touchDev ? 170 : 140;
+  const R = touchDev ? 130 : 120;
   for (const s of stars) {
     if (!reduce) { s.x += s.vx; s.y += s.vy; if (s.x < 0) s.x = W; if (s.x > W) s.x = 0; if (s.y < 0) s.y = H; if (s.y > H) s.y = 0; }
     const d = Math.hypot(s.x - mx, s.y - my);
-    if (d < R && glow > 0) { sx.strokeStyle = `rgba(11,110,115,${(1 - d / R) * (touchDev ? .7 : .5) * glow})`; sx.lineWidth = touchDev ? .9 : .7; sx.beginPath(); sx.moveTo(s.x, s.y); sx.lineTo(mx, my); sx.stroke(); }
+    if (d < R && glow > 0) { sx.strokeStyle = `rgba(11,110,115,${(1 - d / R) * (touchDev ? .2 : .24) * glow})`; sx.lineWidth = .6; sx.beginPath(); sx.moveTo(s.x, s.y); sx.lineTo(mx, my); sx.stroke(); }
     sx.fillStyle = `rgba(29,34,56,${s.a*.55})`; sx.beginPath(); sx.arc(s.x, s.y, s.r, 0, 6.283); sx.fill();
   }
   if (!reduce) requestAnimationFrame(drawSky);
