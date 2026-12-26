@@ -15,5 +15,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
     if (a) gtag('event', 'email_click', { link_text: a.textContent.trim().slice(0, 100) });
+    var b = e.target.closest && e.target.closest('a[href^="https://calendar.app.google/"]');
+    if (b) gtag('event', 'booking_click', { link_text: b.textContent.trim().slice(0, 100) });
   });
 })();
